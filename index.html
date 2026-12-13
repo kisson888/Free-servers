@@ -151,7 +151,8 @@ function syncFromHash(){
 
 async function init(){
   try{
-    const res = await fetch("manifest.json", {cache:"no-cache"});
+    const base = location.pathname.replace(/\/[^/]*$/, "/");
+    const res = await fetch(base + "manifest.json", {cache:"no-cache"});
     if(!res.ok) throw new Error("manifest " + res.status);
     TREE = await res.json();
     current = TREE;
