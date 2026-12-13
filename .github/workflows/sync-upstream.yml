@@ -23,3 +23,18 @@ jobs:
           upstream_sync_branch: "main"
           target_sync_branch: "main"
           target_repo_token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Regenerate manifest
+        run: python3 tools/generate-manifest.py
+
+      - name: Commit manifest if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add manifest.json
+          if git diff --cached --quiet; then
+            echo "No manifest change."
+          else
+            git commit -m "chore: 刷新目录清单 manifest.json"
+            git push
+          fi
