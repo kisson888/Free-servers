@@ -47,7 +47,10 @@ ul.list a:hover{background:var(--hover)}
 .name{flex:1;word-break:break-all}
 .size{color:var(--muted);font-size:13px;flex:none}
 .empty{padding:30px;text-align:center;color:var(--muted)}
-footer{margin-top:20px;color:var(--muted);font-size:12px;text-align:center}
+footer{margin-top:20px;color:var(--muted);font-size:12px;text-align:center;line-height:1.9}
+footer a{color:var(--link);text-decoration:none;word-break:break-all}
+footer a:hover{text-decoration:underline}
+footer .alt{display:block;margin-top:4px}
 </style>
 </head>
 <body>
@@ -66,7 +69,10 @@ footer{margin-top:20px;color:var(--muted);font-size:12px;text-align:center}
 
   <ul class="list" id="list"></ul>
 
-  <footer>静态目录页 · 数据来自仓库 main 分支快照</footer>
+  <footer>
+    静态目录页 · 数据来自仓库 main 分支快照
+    <span class="alt">备用入口（GitHub Pages）：<a href="https://kisson888.github.io/Free-servers/" target="_blank" rel="noopener">https://kisson888.github.io/Free-servers/</a></span>
+  </footer>
 </div>
 
 <script>
@@ -156,8 +162,7 @@ const TREE = {
       {type:"file", name:"sub_es.png", path:"static/sub_es.png", size:976},
       {type:"file", name:"sub_fr", path:"static/sub_fr", size:5004},
       {type:"file", name:"sub_fr.png", path:"static/sub_fr.png", size:1003},
-      {type:"file", name:"sub_hi", path:"static/sub_hi", size:4808},
-      {type:"file", name:"sub_hi.png", path:"static/sub_hi.png", size:1026},
+      {type:"file", name:"sub_hi", path:"static/sub_hi.md", path:"static/README-hi.md", size:48767},
       {type:"file", name:"sub_id", path:"static/sub_id", size:5416},
       {type:"file", name:"sub_id.png", path:"static/sub_id.png", size:1013},
       {type:"file", name:"sub_ja", path:"static/sub_ja", size:5328},
