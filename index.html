@@ -2,17 +2,273 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<title>Free Servers</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Servers · 文件目录</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,sans-serif}
-body{padding:40px;max-width:900px;margin:0 auto}
-h1{margin-bottom:20px;color:#222}
-a{display:block;padding:8px 0;color:#0066cc}
-a:hover{color:#004499}
+:root{
+  --bg:#f6f7f9;--card:#fff;--text:#1f2328;--muted:#6b7280;
+  --line:#e5e7eb;--link:#0b5fff;--dir:#7c3aed;--hover:#f3f4f6;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  background:var(--bg);color:var(--text);padding:24px 16px;
+}
+.wrap{max-width:960px;margin:0 auto}
+header{margin-bottom:18px}
+header h1{font-size:22px;margin-bottom:6px}
+header p{color:var(--muted);font-size:14px}
+.bar{
+  display:flex;gap:10px;margin:16px 0;flex-wrap:wrap;align-items:center;
+}
+.bar input{
+  flex:1;min-width:200px;padding:10px 14px;border:1px solid var(--line);
+  border-radius:10px;font-size:15px;background:var(--card);
+}
+.bar input:focus{outline:none;border-color:var(--link)}
+.count{color:var(--muted);font-size:13px;white-space:nowrap}
+.breadcrumb{
+  padding:10px 14px;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;margin-bottom:14px;font-size:14px;color:var(--muted);
+}
+.breadcrumb a{color:var(--link);text-decoration:none}
+.breadcrumb a:hover{text-decoration:underline}
+ul.list{list-style:none;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+ul.list li{border-top:1px solid var(--line)}
+ul.list li:first-child{border-top:none}
+ul.list a{
+  display:flex;align-items:center;gap:12px;padding:13px 16px;
+  text-decoration:none;color:var(--text);font-size:15px;
+}
+ul.list a:hover{background:var(--hover)}
+.icon{width:22px;text-align:center;font-size:16px;flex:none}
+.icon.dir{color:var(--dir)}
+.icon.file{color:var(--muted)}
+.name{flex:1;word-break:break-all}
+.size{color:var(--muted);font-size:13px;flex:none}
+.empty{padding:30px;text-align:center;color:var(--muted)}
+footer{margin-top:20px;color:var(--muted);font-size:12px;text-align:center}
 </style>
 </head>
 <body>
-<h1>文件列表</h1>
-<p>可以直接访问仓库内各文件路径。</p>
+<div class="wrap">
+  <header>
+    <h1>📁 Free Servers 文件目录</h1>
+    <p>点击文件夹进入，点击文件直接打开。检索框可按名称过滤。</p>
+  </header>
+
+  <div class="bar">
+    <input id="search" type="search" placeholder="过滤当前目录文件名…" />
+    <span class="count" id="count"></span>
+  </div>
+
+  <div class="breadcrumb" id="crumb"></div>
+
+  <ul class="list" id="list"></ul>
+
+  <footer>静态目录页 · 数据来自仓库 main 分支快照</footer>
+</div>
+
+<script>
+// ===== 文件树（来自 kisson888/Free-servers 仓库 main 分支） =====
+const TREE = {
+  type:"dir", name:"", path:"/", children:[
+    {type:"dir", name:"docs", path:"docs", children:[
+      {type:"dir", name:"client-tutorials", path:"docs/client-tutorials", children:[
+        {type:"file", name:"ar.md", path:"docs/client-tutorials/ar.md", size:46968},
+        {type:"file", name:"bn.md", path:"docs/client-tutorials/bn.md", size:77183},
+        {type:"file", name:"catalog.json", path:"docs/client-tutorials/catalog.json", size:9637},
+        {type:"file", name:"de.md", path:"docs/client-tutorials/de.md", size:41171},
+        {type:"file", name:"en.md", path:"docs/client-tutorials/en.md", size:31918},
+        {type:"file", name:"es.md", path:"docs/client-tutorials/es.md", size:37340},
+        {type:"file", name:"fr.md", path:"docs/client-tutorials/fr.md", size:40529},
+        {type:"file", name:"free_servers_tutorials.py", path:"docs/client-tutorials/free_servers_tutorials.py", size:6190},
+        {type:"file", name:"hi.md", path:"docs/client-tutorials/hi.md", size:73649},
+        {type:"file", name:"id.md", path:"docs/client-tutorials/id.md", size:33145},
+        {type:"file", name:"ja.md", path:"docs/client-tutorials/ja.md", size:44221},
+        {type:"file", name:"ko-KR.md", path:"docs/client-tutorials/ko-KR.md", size:39312},
+        {type:"dir", name:"locales", path:"docs/client-tutorials/locales", children:[
+          {type:"file', name:'ar.json', path:'docs/client-tutorials/locales/ar.json', size:6726},
+          {type:'file', name:'bn.json', path:'docs/client-tutorials/locales/bn.json', size:11330},
+          {type:'file', name:'de.json', path:'docs/client-tutorials/locales/de.json', size:5811},
+          {type:'file', name:'en.json', path:'docs/client-tutorials/locales/en.json', size:4620},
+          {type:'file', name:'es.json', path:'docs/client-tutorials/locales/es.json', size:5329},
+          {type:'file', name:'fr.json', path:'docs/client-tutorials/locales/fr.json', size:5711},
+          {type:'file', name:'hi.json', path:'docs/client-tutorials/locales/hi.json', size:10737},
+          {type:'file', name:'id.json', path:'docs/client-tutorials/locales/id.json', size:4791},
+          {type:'file', name:'ja.json', path:'docs/client-tutorials/locales/ja.json', size:6420},
+          {type:'file', name:'ko-KR.json', path:'docs/client-tutorials/locales/ko-KR.json', size:5521},
+          {type:'file', name:'pl.json', path:'docs/client-tutorials/locales/pl.json', size:5192},
+          {type:'file', name:'pt-BR.json', path:'docs/client-tutorials/locales/pt-BR.json', size:5235},
+          {type:'file', name:'ru.json', path:'docs/client-tutorials/locales/ru.json', size:8492},
+          {type:'file', name:'ur-PK.json', path:'docs/client-tutorials/locales/ur-PK.json', size:7533},
+          {type:'file', name:'vi.json', path:'docs/client-tutorials/locales/vi.json', size:5937},
+          {type:'file', name:'zh.json', path:'docs/client-tutorials/locales/zh.json', size:3989}
+        ]},
+        {type:"file", name:"pl.md", path:"docs/client-tutorials/pl.md", size:36429},
+        {type:"file", name:"pt-BR.md", path:"docs/client-tutorials/pt-BR.md", size:36939},
+        {type:"file", name:"ru.md", path:"docs/client-tutorials/ru.md", size:58669},
+        {type:"file", name:"ur-PK.md", path:"docs/client-tutorials/ur-PK.md", size:52445},
+        {type:"file", name:"vi.md", path:"docs/client-tutorials/vi.md", size:42086},
+        {type:"file", name:"zh.md", path:"docs/client-tutorials/zh.md", size:27947}
+      ]}
+    ]},
+    {type:"dir", name:"static", path:"static", children:[
+      {type:"file", name:"README-ar.md", path:"static/README-ar.md", size:37744},
+      {type:"file", name:"README-bn.md", path:"static/README-bn.md", size:49120},
+      {type:"file", name:"README-de.md", path:"static/README-de.md", size:33540},
+      {type:"file", name:"README-en.md", path:"static/README-en.md", size:31844},
+      {type:"file", name:"README-es.md", path:"static/README-es.md", size:32687},
+      {type:"file", name:"README-fr.md", path:"static/README-fr.md", size:33385},
+      {type:"file", name:"README-hi.md", path:"static/README-hi.md", size:48767},
+      {type:"file", name:"README-id.md", path:"static/README-id.md", size:31955},
+      {type:"file", name:"README-ja.md", path:"static/README-ja.md", size:35528},
+      {type:"file", name:"README-ko-KR.md", path:"static/README-ko-KR.md", size:32093},
+      {type:"file", name:"README-pl.md", path:"static/README-pl.md", size:33064},
+      {type:"file", name:"README-pt-BR.md", path:"static/README-pt-BR.md", size:32801},
+      {type:"file", name:"README-ru.md", path:"static/README-ru.md", size:43522},
+      {type:"file", name:"README-ur-PK.md", path:"static/README-ur-PK.md", size:38469},
+      {type:"file", name:"README-vi.md", path:"static/README-vi.md", size:36413},
+      {type:"file", name:"sub-cloudflare_ar.png", path:"static/sub-cloudflare_ar.png", size:831},
+      {type:"file", name:"sub-cloudflare_bn.png", path:"static/sub-cloudflare_bn.png", size:843},
+      {type:"file", name:"sub-cloudflare_de.png", path:"static/sub-cloudflare_de.png", size:856},
+      {type:"file", name:"sub-cloudflare_en.png", path:"static/sub-cloudflare_en.png", size:836},
+      {type:"file", name:"sub-cloudflare_es.png", path:"static/sub-cloudflare_es.png", size:867},
+      {type:"file", name:"sub-cloudflare_fr.png", path:"static/sub-cloudflare_fr.png", size:843},
+      {type:"file", name:"sub-cloudflare_hi.png", path:"static/sub-cloudflare_hi.png", size:825},
+      {type:"file", name:"sub-cloudflare_id.png", path:"static/sub-cloudflare_id.png", size:834},
+      {type:"file", name:"sub-cloudflare_ja.png", path:"static/sub-cloudflare_ja.png", size:846},
+      {type:"file", name:"sub-cloudflare_ko-KR.png", path:"static/sub-cloudflare_ko-KR.png", size:856},
+      {type:"file", name:"sub-cloudflare_pl.png", path:"static/sub-cloudflare_pl.png", size:853},
+      {type:"file", name:"sub-cloudflare_pt-BR.png", path:"static/sub-cloudflare_pt-BR.png", size:883},
+      {type:"file", name:"sub-cloudflare_ru.png", path:"static/sub-cloudflare_ru.png", size:833},
+      {type:"file", name:"sub-cloudflare_ur-PK.png", path:"static/sub-cloudflare_ur-PK.png", size:831},
+      {type:"file", name:"sub-cloudflare_vi.png", path:"static/sub-cloudflare_vi.png", size:856},
+      {type:"file", name:"sub_ar", path:"static/sub_ar", size:5796},
+      {type:"file", name:"sub_ar.png", path:"static/sub_ar.png", size:1036},
+      {type:"file", name:"sub_bn", path:"static/sub_bn", size:5252},
+      {type:"file", name:"sub_bn.png", path:"static/sub_bn.png", size:992},
+      {type:"file", name:"sub_de", path:"static/sub_de", size:5652},
+      {type:"file", name:"sub_de.png", path:"static/sub_de.png", size:970},
+      {type:"file", name:"sub_en", path:"static/sub_en", size:6340},
+      {type:"file", name:"sub_en.png", path:"static/sub_en.png", size:923},
+      {type:"file", name:"sub_es", path:"static/sub_es", size:4388},
+      {type:"file", name:"sub_es.png", path:"static/sub_es.png", size:976},
+      {type:"file", name:"sub_fr", path:"static/sub_fr", size:5004},
+      {type:"file", name:"sub_fr.png", path:"static/sub_fr.png", size:1003},
+      {type:"file", name:"sub_hi", path:"static/sub_hi", size:4808},
+      {type:"file", name:"sub_hi.png", path:"static/sub_hi.png", size:1026},
+      {type:"file", name:"sub_id", path:"static/sub_id", size:5416},
+      {type:"file", name:"sub_id.png", path:"static/sub_id.png", size:1013},
+      {type:"file", name:"sub_ja", path:"static/sub_ja", size:5328},
+      {type:"file", name:"sub_ja.png", path:"static/sub_ja.png", size:991},
+      {type:"file", name:"sub_ko-KR", path:"static/sub_ko-KR", size:4824},
+      {type:"file", name:"sub_ko-KR.png", path:"static/sub_ko-KR.png", size:1001},
+      {type:"file", name:"sub_pl", path:"static/sub_pl", size:5024},
+      {type:"file", name:"sub_pl.png", path:"static/sub_pl.png", size:967},
+      {type:"file", name:"sub_pt-BR", path:"static/sub_pt-BR", size:4852},
+      {type:"file", name:"sub_pt-BR.png", path:"static/sub_pt-BR.png", size:1048},
+      {type:"file", name:"sub_ru", path:"static/sub_ru", size:6652},
+      {type:"file", name:"sub_ru.png", path:"static/sub_ru.png", size:1003},
+      {type:"file", name:"sub_ur-PK", path:"static/sub_ur-PK", size:4260},
+      {type:"file", name:"sub_ur-PK.png", path:"static/sub_ur-PK.png", size:1012},
+      {type:"file", name:"sub_vi", path:"static/sub_vi", size:6876},
+      {type:"file", name:"sub_vi.png", path:"static/sub_vi.png", size:1032}
+    ]},
+    {type:"dir", name:".github", path:".github", children:[
+      {type:"dir", name:"workflows", path:".github/workflows", children:[
+        {type:"file", name:"sync-upstream.yml", path:".github/workflows/sync-upstream.yml", size:663}
+      ]}
+    ]},
+    {type:"file", name:"README.md", path:"README.md", size:27773},
+    {type:"file", name:"sub", path:"sub", size:3624},
+    {type:"file", name:"sub-cloudflare.png", path:"sub-cloudflare.png", size:706},
+    {type:"file", name:"sub.png", path:"sub.png", size:991},
+    {type:"file", name:"sub2.png", path:"sub2.png", size:1094}
+  ]
+};
+
+const listEl = document.getElementById("list");
+const crumbEl = document.getElementById("crumb");
+const searchEl = document.getElementById("search");
+const countEl = document.getElementById("count");
+let current = TREE;
+let currentPath = [];
+
+function findNode(pathSegments){
+  let node = TREE;
+  for(const seg of pathSegments){
+    node = (node.children||[]).find(c=>c.name===seg);
+    if(!node) return null;
+  }
+  return node;
+}
+
+function fmtSize(n){
+  if(n == null) return "";
+  if(n < 1024) return n + " B";
+  if(n < 1024*1024) return (n/1024).toFixed(1) + " KB";
+  return (n/1024/1024).toFixed(2) + " MB";
+}
+
+function escapeHtml(s){
+  return s.replace(/[&<>"']/g, m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+}
+
+function render(){
+  const q = searchEl.value.trim().toLowerCase();
+  const items = (current.children||[]).slice();
+  items.sort((a,b)=>{
+    if(a.type!==b.type) return a.type==="dir"?-1:1;
+    return a.name.localeCompare(b.name);
+  });
+  const filtered = q ? items.filter(i=>i.name.toLowerCase().includes(q)) : items;
+
+  let crumbs = '<a href="#/">根目录</a>';
+  currentPath.forEach((seg,i)=>{
+    crumbs += ' / <a href="#/' + currentPath.slice(0,i+1).map(encodeURIComponent).join("/") + '">' + escapeHtml(seg) + '</a>';
+  });
+  crumbEl.innerHTML = crumbs;
+
+  if(filtered.length===0){
+    listEl.innerHTML = '<li class="empty">没有匹配的条目</li>';
+    countEl.textContent = "";
+    return;
+  }
+
+  countEl.textContent = filtered.length + " 项";
+  listEl.innerHTML = filtered.map(item=>{
+    if(item.type==="dir"){
+      const href = "#/" + [...currentPath, item.name].map(encodeURIComponent).join("/");
+      return `<li><a href="${href}"><span class="icon dir">📁</span><span class="name">${escapeHtml(item.name)}</span></a></li>`;
+    }
+    const href = "./" + item.path.split("/").map(encodeURIComponent).join("/");
+    const ext = item.name.split(".").pop().toLowerCase();
+    let icon = "📄";
+    if(["png","jpg","jpeg","gif","svg","webp"].includes(ext)) icon="🖼️";
+    else if(["md","txt"].includes(ext)) icon="📝";
+    else if(["json"].includes(ext)) icon="🔧";
+    else if(["py","yml","yaml"].includes(ext)) icon="🐍";
+    return `<li><a href="${href}" target="_blank"><span class="icon file">${icon}</span><span class="name">${escapeHtml(item.name)}</span><span class="size">${fmtSize(item.size)}</span></a></li>`;
+  }).join("");
+}
+
+function syncFromHash(){
+  const raw = location.hash.replace(/^#\//,"");
+  const segs = raw ? raw.split("/").filter(Boolean).map(decodeURIComponent) : [];
+  const node = findNode(segs);
+  if(node && node.type==="dir"){
+    current = node; currentPath = segs;
+  }else{
+    current = TREE; currentPath = [];
+  }
+  searchEl.value = "";
+  render();
+}
+
+searchEl.addEventListener("input", render);
+window.addEventListener("hashchange", syncFromHash);
+syncFromHash();
+</script>
 </body>
 </html>
