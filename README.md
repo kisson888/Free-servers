@@ -59,6 +59,7 @@ Android 项目与版本：[GitHub](https://github.com/Pawdroid/shadowrocket_for_
 
 
 ```
+vless://e9a26cdb-9557-4575-971b-49ce16f905ac@170.62.194.102:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=anytype.io&allowInsecure=1&fp=chrome&security=reality&pbk=1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A&sid=eb3f70d5c2adb308#%E7%BE%8E%E5%9B%BD+V2CROSS.COM
 vless://e9a26cdb-9557-4575-971b-49ce16f905ac@170.62.194.101:443?&security=reality&flow=xtls-rprx-vision&pbk=1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A&sid=eb3f70d5c2adb308&fp=firefox&sni=anytype.io&type=tcp&headerType=none&host=anytype.io&path=%2F#%E7%BE%8E%E5%9B%BD+V2CROSS.COM
 ```
 
