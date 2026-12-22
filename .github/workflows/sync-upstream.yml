@@ -1,7 +1,7 @@
 name: Sync Fork Pawdroid/Free-servers
 on:
   schedule:
-    # 原仓库 6 小时更新一次，这里可以 6 小时同步一次；UTC 时间
+    # 上游约 6 小时更新一次，这里同步同频；UTC 时间
     - cron: '0 */6 * * *'
   workflow_dispatch:
 
@@ -16,13 +16,22 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Sync upstream
-        uses: aormsby/Fork-Sync-With-Upstream-action@v3.4
-        with:
-          upstream_sync_repo: "Pawdroid/Free-servers"
-          upstream_sync_branch: "main"
-          target_sync_branch: "main"
-          target_repo_token: ${{ secrets.GITHUB_TOKEN }}
+      # 本仓库与上游没有共同提交历史，任何 merge / pull 都会失败。
+      # 所以不复用 Fork-Sync action，改成只把上游内容取过来覆盖同名文件。
+      - name: Pull upstream files
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git remote add upstream https://github.com/Pawdroid/Free-servers.git 2>/dev/null || true
+          git fetch --depth=1 --no-tags upstream main
+          git checkout FETCH_HEAD -- README.md sub sub.png sub2.png sub-cloudflare.png docs static
+          if git diff --cached --quiet; then
+            echo "上游无新内容，跳过提交"
+            exit 0
+          fi
+          git commit -m "chore: 同步上游 Pawdroid/Free-servers"
+          git push
 
       - name: Regenerate manifest
         run: python3 tools/generate-manifest.py
