@@ -271,106 +271,106 @@
           "type": "file",
           "name": "README-ar.md",
           "path": "static/README-ar.md",
-          "size": 38365,
-          "sizeText": "37.5 KB"
+          "size": 37585,
+          "sizeText": "36.7 KB"
         },
         {
           "type": "file",
           "name": "README-bn.md",
           "path": "static/README-bn.md",
-          "size": 48837,
-          "sizeText": "47.7 KB"
+          "size": 49414,
+          "sizeText": "48.3 KB"
         },
         {
           "type": "file",
           "name": "README-de.md",
           "path": "static/README-de.md",
-          "size": 33625,
-          "sizeText": "32.8 KB"
+          "size": 33747,
+          "sizeText": "33.0 KB"
         },
         {
           "type": "file",
           "name": "README-en.md",
           "path": "static/README-en.md",
-          "size": 31111,
-          "sizeText": "30.4 KB"
+          "size": 31040,
+          "sizeText": "30.3 KB"
         },
         {
           "type": "file",
           "name": "README-es.md",
           "path": "static/README-es.md",
-          "size": 33465,
-          "sizeText": "32.7 KB"
+          "size": 32975,
+          "sizeText": "32.2 KB"
         },
         {
           "type": "file",
           "name": "README-fr.md",
           "path": "static/README-fr.md",
-          "size": 33644,
-          "sizeText": "32.9 KB"
+          "size": 34274,
+          "sizeText": "33.5 KB"
         },
         {
           "type": "file",
           "name": "README-hi.md",
           "path": "static/README-hi.md",
-          "size": 48979,
-          "sizeText": "47.8 KB"
+          "size": 49593,
+          "sizeText": "48.4 KB"
         },
         {
           "type": "file",
           "name": "README-id.md",
           "path": "static/README-id.md",
-          "size": 32147,
-          "sizeText": "31.4 KB"
+          "size": 31966,
+          "sizeText": "31.2 KB"
         },
         {
           "type": "file",
           "name": "README-ja.md",
           "path": "static/README-ja.md",
-          "size": 36147,
-          "sizeText": "35.3 KB"
+          "size": 36784,
+          "sizeText": "35.9 KB"
         },
         {
           "type": "file",
           "name": "README-ko-KR.md",
           "path": "static/README-ko-KR.md",
-          "size": 34003,
-          "sizeText": "33.2 KB"
+          "size": 32294,
+          "sizeText": "31.5 KB"
         },
         {
           "type": "file",
           "name": "README-pl.md",
           "path": "static/README-pl.md",
-          "size": 33800,
-          "sizeText": "33.0 KB"
+          "size": 32338,
+          "sizeText": "31.6 KB"
         },
         {
           "type": "file",
           "name": "README-pt-BR.md",
           "path": "static/README-pt-BR.md",
-          "size": 33623,
-          "sizeText": "32.8 KB"
+          "size": 33930,
+          "sizeText": "33.1 KB"
         },
         {
           "type": "file",
           "name": "README-ru.md",
           "path": "static/README-ru.md",
-          "size": 43122,
-          "sizeText": "42.1 KB"
+          "size": 42911,
+          "sizeText": "41.9 KB"
         },
         {
           "type": "file",
           "name": "README-ur-PK.md",
           "path": "static/README-ur-PK.md",
-          "size": 39431,
-          "sizeText": "38.5 KB"
+          "size": 38804,
+          "sizeText": "37.9 KB"
         },
         {
           "type": "file",
           "name": "README-vi.md",
           "path": "static/README-vi.md",
-          "size": 35341,
-          "sizeText": "34.5 KB"
+          "size": 35551,
+          "sizeText": "34.7 KB"
         },
         {
           "type": "file",
@@ -481,8 +481,8 @@
           "type": "file",
           "name": "sub_ar",
           "path": "static/sub_ar",
-          "size": 6624,
-          "sizeText": "6.5 KB"
+          "size": 5584,
+          "sizeText": "5.5 KB"
         },
         {
           "type": "file",
@@ -495,8 +495,8 @@
           "type": "file",
           "name": "sub_bn",
           "path": "static/sub_bn",
-          "size": 4876,
-          "sizeText": "4.8 KB"
+          "size": 5644,
+          "sizeText": "5.5 KB"
         },
         {
           "type": "file",
@@ -509,8 +509,8 @@
           "type": "file",
           "name": "sub_de",
           "path": "static/sub_de",
-          "size": 5764,
-          "sizeText": "5.6 KB"
+          "size": 5928,
+          "sizeText": "5.8 KB"
         },
         {
           "type": "file",
@@ -523,8 +523,8 @@
           "type": "file",
           "name": "sub_en",
           "path": "static/sub_en",
-          "size": 5364,
-          "sizeText": "5.2 KB"
+          "size": 5268,
+          "sizeText": "5.1 KB"
         },
         {
           "type": "file",
@@ -537,8 +537,8 @@
           "type": "file",
           "name": "sub_es",
           "path": "static/sub_es",
-          "size": 5428,
-          "sizeText": "5.3 KB"
+          "size": 4772,
+          "sizeText": "4.7 KB"
         },
         {
           "type": "file",
@@ -551,8 +551,8 @@
           "type": "file",
           "name": "sub_fr",
           "path": "static/sub_fr",
-          "size": 5348,
-          "sizeText": "5.2 KB"
+          "size": 6188,
+          "sizeText": "6.0 KB"
         },
         {
           "type": "file",
@@ -565,8 +565,8 @@
           "type": "file",
           "name": "sub_hi",
           "path": "static/sub_hi",
-          "size": 5088,
-          "sizeText": "5.0 KB"
+          "size": 5908,
+          "sizeText": "5.8 KB"
         },
         {
           "type": "file",
@@ -579,8 +579,8 @@
           "type": "file",
           "name": "sub_id",
           "path": "static/sub_id",
-          "size": 5672,
-          "sizeText": "5.5 KB"
+          "size": 5428,
+          "sizeText": "5.3 KB"
         },
         {
           "type": "file",
@@ -593,8 +593,8 @@
           "type": "file",
           "name": "sub_ja",
           "path": "static/sub_ja",
-          "size": 6152,
-          "sizeText": "6.0 KB"
+          "size": 7004,
+          "sizeText": "6.8 KB"
         },
         {
           "type": "file",
@@ -607,8 +607,8 @@
           "type": "file",
           "name": "sub_ko-KR",
           "path": "static/sub_ko-KR",
-          "size": 7372,
-          "sizeText": "7.2 KB"
+          "size": 5092,
+          "sizeText": "5.0 KB"
         },
         {
           "type": "file",
@@ -621,8 +621,8 @@
           "type": "file",
           "name": "sub_pl",
           "path": "static/sub_pl",
-          "size": 6008,
-          "sizeText": "5.9 KB"
+          "size": 4056,
+          "sizeText": "4.0 KB"
         },
         {
           "type": "file",
@@ -635,8 +635,8 @@
           "type": "file",
           "name": "sub_pt-BR",
           "path": "static/sub_pt-BR",
-          "size": 5948,
-          "sizeText": "5.8 KB"
+          "size": 6360,
+          "sizeText": "6.2 KB"
         },
         {
           "type": "file",
@@ -649,8 +649,8 @@
           "type": "file",
           "name": "sub_ru",
           "path": "static/sub_ru",
-          "size": 6120,
-          "sizeText": "6.0 KB"
+          "size": 5836,
+          "sizeText": "5.7 KB"
         },
         {
           "type": "file",
@@ -663,8 +663,8 @@
           "type": "file",
           "name": "sub_ur-PK",
           "path": "static/sub_ur-PK",
-          "size": 5544,
-          "sizeText": "5.4 KB"
+          "size": 4708,
+          "sizeText": "4.6 KB"
         },
         {
           "type": "file",
@@ -677,8 +677,8 @@
           "type": "file",
           "name": "sub_vi",
           "path": "static/sub_vi",
-          "size": 5444,
-          "sizeText": "5.3 KB"
+          "size": 5724,
+          "sizeText": "5.6 KB"
         },
         {
           "type": "file",
@@ -693,15 +693,15 @@
       "type": "file",
       "name": "README.md",
       "path": "README.md",
-      "size": 27541,
-      "sizeText": "26.9 KB"
+      "size": 28015,
+      "sizeText": "27.4 KB"
     },
     {
       "type": "file",
       "name": "sub",
       "path": "sub",
-      "size": 3316,
-      "sizeText": "3.2 KB"
+      "size": 3948,
+      "sizeText": "3.9 KB"
     },
     {
       "type": "file",
