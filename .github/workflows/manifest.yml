@@ -15,6 +15,13 @@ jobs:
         with:
           fetch-depth: 0
 
+      # 目录页的“更新时间”取上游仓库的提交时间，这里先把上游历史拉下来
+      - name: Fetch upstream history
+        run: |
+          git remote add upstream https://github.com/Pawdroid/Free-servers.git 2>/dev/null || true
+          git fetch --no-tags upstream main:refs/remotes/upstream/main \
+            || echo "上游历史拉取失败，时间退回本地提交时间"
+
       - name: Regenerate manifest
         run: python3 tools/generate-manifest.py
 

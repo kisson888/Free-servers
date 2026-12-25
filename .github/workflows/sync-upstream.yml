@@ -18,14 +18,15 @@ jobs:
 
       # 本仓库与上游没有共同提交历史，任何 merge / pull 都会失败。
       # 所以不复用 Fork-Sync action，改成只把上游内容取过来覆盖同名文件。
+      # 顺便保留 upstream/main 这个 ref，manifest 生成时用它取“上游更新时间”。
       - name: Pull upstream files
         run: |
           set -e
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git remote add upstream https://github.com/Pawdroid/Free-servers.git 2>/dev/null || true
-          git fetch --depth=1 --no-tags upstream main
-          git checkout FETCH_HEAD -- README.md sub sub.png sub2.png sub-cloudflare.png docs static
+          git fetch --no-tags upstream main:refs/remotes/upstream/main
+          git checkout refs/remotes/upstream/main -- README.md sub sub.png sub2.png sub-cloudflare.png docs static
           if git diff --cached --quiet; then
             echo "上游无新内容，跳过提交"
             exit 0
