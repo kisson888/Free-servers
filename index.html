@@ -8,7 +8,7 @@
 :root{
   --bg:#f6f7f9;--card:#fff;--text:#1f2328;--muted:#6b7280;
   --line:#e5e7eb;--link:#0b5fff;--dir:#7c3aed;--hover:#f3f4f6;--fresh:#0f9d58;
-  --w-size:78px;
+  --w-size:78px;--w-time:118px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 body{
@@ -49,6 +49,7 @@ header p{color:var(--muted);font-size:14px}
 }
 .cols .c-name{flex:1}
 .cols .c-size{width:var(--w-size);flex:none;text-align:right}
+.cols .c-time{width:var(--w-time);flex:none;text-align:right}
 ul.list{list-style:none;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
 ul.list li{border-top:1px solid var(--line)}
 ul.list li:first-child{border-top:none}
@@ -62,6 +63,7 @@ ul.list a:hover{background:var(--hover)}
 .icon.file{color:var(--muted)}
 .name{flex:1;word-break:break-all}
 .size{color:var(--muted);font-size:13px;flex:none;width:var(--w-size);text-align:right}
+.time{color:var(--muted);font-size:13px;flex:none;width:var(--w-time);text-align:right;font-variant-numeric:tabular-nums}
 .empty{padding:30px;text-align:center;color:var(--muted)}
 .loading{padding:30px;text-align:center;color:var(--muted)}
 footer{margin-top:20px;color:var(--muted);font-size:12px;text-align:center;line-height:1.9}
@@ -70,6 +72,7 @@ footer a:hover{text-decoration:underline}
 footer .alt{display:block;margin-top:4px}
 @media (max-width:520px){
   .size,.cols .c-size{display:none}
+  .time,.cols .c-time{width:96px;font-size:12px}
 }
 </style>
 </head>
@@ -92,12 +95,12 @@ footer .alt{display:block;margin-top:4px}
 
   <div class="breadcrumb" id="crumb"></div>
 
-  <div class="cols"><span class="c-name">名称</span><span class="c-size">大小</span></div>
+  <div class="cols"><span class="c-name">名称</span><span class="c-size">大小</span><span class="c-time">本仓库更新</span></div>
   <ul class="list" id="list"><li class="loading">正在加载目录…</li></ul>
 
   <footer>
     静态目录页 · 清单由仓库自动生成
-    <span class="alt">时间取自上游仓库最近一次提交，本仓库每 6 小时同步一次</span>
+    <span class="alt">列表时间取本仓库该文件最后一次提交；顶部徽标为上游仓库更新时间，本仓库每 6 小时同步一次</span>
     <span class="alt">备用入口（GitHub Pages）：<a href="https://kisson888.github.io/Free-servers/" target="_blank" rel="noopener">https://kisson888.github.io/Free-servers/</a></span>
   </footer>
 </div>
@@ -151,6 +154,26 @@ function agoText(iso){
   return Math.floor(hours/24) + " 天前";
 }
 
+// 文件夹没有自己的提交时间，取子项里最新的作为“本仓库更新”
+function latestSynced(node){
+  if(node.type === "file") return node.syncedIso || null;
+  let latest = null;
+  for(const c of (node.children || [])){
+    const t = latestSynced(c);
+    if(t && (!latest || t > latest)) latest = t;
+  }
+  return latest;
+}
+
+function shortTime(iso){
+  if(!iso) return "—";
+  const d = new Date(iso);
+  if(isNaN(d.getTime())) return "—";
+  const p = n => String(n).padStart(2, "0");
+  const md = `${p(d.getMonth()+1)}-${p(d.getDate())} ${p(d.getHours())}:${p(d.getMinutes())}`;
+  return d.getFullYear() === new Date().getFullYear() ? md : `${d.getFullYear()}-${md.slice(0,5)}`;
+}
+
 function renderBadge(){
   const up = (TREE && TREE.upstream) || {};
   if(!up.updated){ badgeEl.hidden = true; return; }
@@ -182,13 +205,18 @@ function render(){
 
   countEl.textContent = filtered.length + " 项";
   listEl.innerHTML = filtered.map(item=>{
+    const syncedIso = latestSynced(item);
+    const tipParts = [];
+    if(syncedIso) tipParts.push("本仓库更新 " + shortTime(syncedIso));
+    if(item.updated) tipParts.push("上游更新 " + item.updated);
+    const tip = tipParts.length ? ` title="${escapeHtml(tipParts.join(" ｜ "))}"` : "";
+    const time = `<span class="time">${escapeHtml(shortTime(syncedIso))}</span>`;
     if(item.type==="dir"){
       const href = "#/" + [...currentPath, item.name].map(encodeURIComponent).join("/");
-      return `<li><a href="${href}"><span class="icon dir">📁</span><span class="name">${escapeHtml(item.name)}</span><span class="size"></span></a></li>`;
+      return `<li><a href="${href}"${tip}><span class="icon dir">📁</span><span class="name">${escapeHtml(item.name)}</span><span class="size"></span>${time}</a></li>`;
     }
     const href = "./" + item.path.split("/").map(encodeURIComponent).join("/");
-    const tip = item.updated ? ` title="上游更新 ${escapeHtml(item.updated)}"` : "";
-    return `<li><a href="${href}" target="_blank"${tip}><span class="icon file">${fileIcon(item.name)}</span><span class="name">${escapeHtml(item.name)}</span><span class="size">${item.sizeText||""}</span></a></li>`;
+    return `<li><a href="${href}" target="_blank"${tip}><span class="icon file">${fileIcon(item.name)}</span><span class="name">${escapeHtml(item.name)}</span><span class="size">${item.sizeText||""}</span>${time}</a></li>`;
   }).join("");
 }
 
