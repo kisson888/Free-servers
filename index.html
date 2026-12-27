@@ -70,6 +70,9 @@ footer{margin-top:20px;color:var(--muted);font-size:12px;text-align:center;line-
 footer a{color:var(--link);text-decoration:none;word-break:break-all}
 footer a:hover{text-decoration:underline}
 footer .alt{display:block;margin-top:4px}
+footer .links{margin-top:8px;font-size:13px}
+footer .links a{margin:0 6px}
+footer .links .sep{color:var(--line)}
 @media (max-width:520px){
   .size,.cols .c-size{display:none}
   .time,.cols .c-time{width:96px;font-size:12px}
@@ -101,8 +104,11 @@ footer .alt{display:block;margin-top:4px}
   <footer>
     静态目录页 · 清单由仓库自动生成
     <span class="alt">列表时间取本仓库该文件最后一次提交；顶部徽标为上游仓库更新时间，本仓库每 6 小时同步一次</span>
-    <span class="alt">主站：<a href="https://vpn.banmu.ink/" target="_blank" rel="noopener">vpn.banmu.ink</a></span>
-    <span class="alt">备用入口（GitHub Pages）：<a href="https://kisson888.github.io/Free-servers/" target="_blank" rel="noopener">kisson888.github.io/Free-servers</a></span>
+    <span class="links">
+      <a href="https://vpn.banmu.ink/" target="_blank" rel="noopener">主站</a>
+      <span class="sep">｜</span>
+      <a href="https://github.com/kisson888/Free-servers" target="_blank" rel="noopener">GitHub 仓库</a>
+    </span>
   </footer>
 </div>
 
