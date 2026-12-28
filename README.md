@@ -59,17 +59,11 @@ Android 项目与版本：[GitHub](https://github.com/Pawdroid/shadowrocket_for_
 
 
 ```
+vless://d2285863-72f2-4ba5-8046-21f5066877ab@140.248.145.242:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=piracy-android.video-streams.org&type=ws&headerType=none&host=piracy-android.video-streams.org&path=%2Fws#%E7%BE%8E%E5%9B%BD+V2CROSS.COM
 vmess://eyJhZGQiOiAiNjQuMjA0LjE0Ny4xMzQiLCAiYWlkIjogMCwgImFscG4iOiAiIiwgImZwIjogIiIsICJob3N0IjogIiIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAibmV0IjogInRjcCIsICJwYXRoIjogIiIsICJwb3J0IjogMTI3MCwgInBzIjogIlx1N2Y4ZVx1NTZmZCBcdTUyYTBcdTVkZGUiLCAic2N5IjogImF1dG8iLCAic2VjdXJpdHkiOiAiYXV0byIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIifQ==
-vless://d2285863-72f2-4ba5-8046-21f5066877ab@joyfuller-altruists.quick-cdn.net:443?encryption=none&security=tls&sni=joyfuller-altruists.quick-cdn.net&fp=chrome&type=ws&host=joyfuller-altruists.quick-cdn.net&path=%2Fws#%E7%91%9E%E5%85%B8+V2CROSS.COM
-vless://d2285863-72f2-4ba5-8046-21f5066877ab@piracy-android.video-streams.org:443?encryption=none&security=tls&sni=piracy-android.video-streams.org&fp=chrome&alpn=http%2F1.1&type=ws&host=piracy-android.video-streams.org&path=%2Fws#%E7%91%9E%E5%85%B8+V2CROSS.COM
-vless://2a32bb23-ba3c-4c61-a6ae-0a13bea2e347@46.28.70.173:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.ubuntu.com&fp=chrome&pbk=AYWmPXv5wk39DJWgeWDYrgcDRahsirUaLmyVYGS_qTY&sid=2c15383bd35ced09&type=tcp&headerType=none#%E4%B9%8C%E5%85%8B%E5%85%B0+V2CROSS.COM
-vless://d2285863-72f2-4ba5-8046-21f5066877ab@anecdotal-part.video-streams.org:443?security=tls&type=ws&path=%2Fws&host=anecdotal-part.video-streams.org&packetEncoding=xudp&sni=anecdotal-part.video-streams.org&fp=chrome#%E7%91%9E%E5%85%B8+V2CROSS.COM
-vless://d2285863-72f2-4ba5-8046-21f5066877ab@piracy-android.video-streams.org:443?security=tls&type=ws&path=%2Fws&host=piracy-android.video-streams.org&packetEncoding=xudp&alpn=http%2F1.1&sni=piracy-android.video-streams.org&fp=chrome#%E7%91%9E%E5%85%B8+V2CROSS.COM
-vless://3825dcb0-bc7e-4c8a-832e-b6d74c98e219@sowt-analitics.me:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=sowt-analitics.me&type=ws&headerType=none&host=sowt-analitics.me&path=%2Fgateway%2Fv1%2Fws%2F4988a090b20f2c75aede7e1984d20ad9#%E4%BF%84%E7%BD%97%E6%96%AF+V2CROSS.COM
 vless://a5073f2f-980e-4692-9228-2a9b9612641a@45.194.66.124:9443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=sirnichki.online&fp=firefox&pbk=WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g&sid=5df35bd583ca9bb0&type=tcp&headerType=none#%E5%8D%97%E9%9D%9E+V2CROSS.COM
-vless://d2285863-72f2-4ba5-8046-21f5066877ab@joyfuller-altruists.quick-cdn.net:443?security=tls&type=ws&path=%2Fws&host=joyfuller-altruists.quick-cdn.net&packetEncoding=xudp&sni=joyfuller-altruists.quick-cdn.net&fp=chrome#%E7%91%9E%E5%85%B8+V2CROSS.COM
-vmess://eyJhZGQiOiAiNjQuMjA0LjE0Ny45OCIsICJhaWQiOiAwLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgImhvc3QiOiAiIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiIiwgInBvcnQiOiAxMjcwLCAicHMiOiAiXHU3ZjhlXHU1NmZkIFx1NTJhMFx1NWRkZSIsICJzY3kiOiAiYXV0byIsICJzZWN1cml0eSI6ICJhdXRvIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLCAic25pIjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICJub25lIiwgInYiOiAiMiJ9
-vless://d2285863-72f2-4ba5-8046-21f5066877ab@imaginary-warren.video-streams.org:443?security=tls&type=ws&path=%2Fws&host=imaginary-warren.video-streams.org&packetEncoding=xudp&sni=imaginary-warren.video-streams.org&fp=chrome&encryption=none#%E7%91%9E%E5%85%B8+V2CROSS.COM
+vless://3825dcb0-bc7e-4c8a-832e-b6d74c98e219@sowt-analitics.me:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=sowt-analitics.me&type=ws&headerType=none&host=sowt-analitics.me&path=%2Fgateway%2Fv1%2Fws%2F4988a090b20f2c75aede7e1984d20ad9#%E4%BF%84%E7%BD%97%E6%96%AF+V2CROSS.COM
+vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?encryption=none&security=reality&sni=6d0d3ct.se5.h1clayd.shop&fp=firefox&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7&type=tcp&headerType=none#%E7%88%B1%E6%B2%99%E5%B0%BC%E4%BA%9A+V2CROSS.COM
 ```
 
 
