@@ -59,17 +59,12 @@ Android 项目与版本：[GitHub](https://github.com/Pawdroid/shadowrocket_for_
 
 
 ```
-vless://ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426@143.203.216.2:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=max.ru&fp=qq&pbk=EVrXNyxaF7gfm8gWVr8UtMOAluOn3nmZfKxPQn-5Fj0&sid=ddb96e4b4dc953d5&type=tcp&headerType=none#%E7%BE%8E%E5%9B%BD+V2CROSS.COM
+vless://6cc640c4-6c30-47a0-92bb-e9b8251d188e@177.202.71.199:2053?encryption=none&security=reality&sni=www.asus.com&fp=chrome&pbk=tPQRefXOJunsTsqgywAqflGivA-7fjxLEXHCY37UgSI&sid=a1b2c3d4e5f6a7b8&type=grpc&authority=&serviceName=grpc&mode=gun#%E5%B7%B4%E8%A5%BF+V2CROSS.COM
+vless://4e291c34-0645-4d87-bcd5-65e87a3c9e66@48.102.40.143:13496?encryption=none&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=x1HbToy2KZgDNNJVgQZcPue_pOMYbDAwsbzzugHisyU&sid=6649ac88&spx=%2Fe563913b952292d&type=tcp&headerType=none#%E7%BE%8E%E5%9B%BD+%E7%BA%BD%E7%BA%A6%28Prudential%29
+vless://a5073f2f-980e-4692-9228-2a9b9612641a@45.198.0.90:10443?encryption=none&security=reality&sni=sirnichki.online&fp=firefox&pbk=WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g&sid=5df35bd583ca9bb0&type=xhttp&path=%2F5c38d3715a329fcb&mode=auto#%E5%8D%97%E9%9D%9E+V2CROSS.COM
 vmess://eyJhZGQiOiAiMjAyLjUwLjI1My44NyIsICJhaWQiOiAwLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgImhvc3QiOiAiIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiIiwgInBvcnQiOiAxMTM3MSwgInBzIjogIlx1NjViMFx1ODk3Zlx1NTE3MCBWMkNST1NTLkNPTSIsICJzY3kiOiAiYXV0byIsICJzZWN1cml0eSI6ICJhdXRvIiwgInNraXAtY2VydC12ZXJpZnkiOiBmYWxzZSwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIifQ==
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cXdJa3k1VmpDVDlOMEtnMFhDMlNWL29FNExMbW9qMkpnQTY3OXhTYWh4ST0@47.87.184.38:443#%E9%A6%99%E6%B8%AF+%E9%98%BF%E9%87%8C%E4%BA%91
-vless://a5073f2f-980e-4692-9228-2a9b9612641a@45.194.66.124:10443?encryption=none&security=reality&sni=sirnichki.online&fp=firefox&pbk=WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g&sid=5df35bd583ca9bb0&type=xhttp&host=sirnichki.online&path=%2F5c38d3715a329fcb&mode=auto#%E5%8D%97%E9%9D%9E+V2CROSS.COM
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.86.135.127:19999#%E7%BE%8E%E5%9B%BD+%E5%8D%8E%E7%9B%9B%E9%A1%BFCogent%E9%80%9A%E4%BF%A1%E5%85%AC%E5%8F%B8
-vmess://eyJhZGQiOiAiMTg1LjE2NC4xNzUuODAiLCAiYWlkIjogMCwgImFscG4iOiAiIiwgImZwIjogIiIsICJob3N0IjogIiIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAibmV0IjogInRjcCIsICJwYXRoIjogIiIsICJwb3J0IjogMTI3MCwgInBzIjogIlx1NGZjNFx1N2Y1N1x1NjVhZiBWMkNST1NTLkNPTSIsICJzY3kiOiAiYXV0byIsICJzZWN1cml0eSI6ICJhdXRvIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLCAic25pIjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICJub25lIiwgInYiOiAiMiJ9
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cXdJa3k1VmpDVDlOMEtnMFhDMlNWL29FNExMbW9qMkpnQTY3OXhTYWh4ST0@47.87.178.216:443#%E9%A6%99%E6%B8%AF+%E9%98%BF%E9%87%8C%E4%BA%91
-vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@79.182.39.16:443?security=reality&type=grpc&mode=gun&serviceName=5b79e8a94241&packetEncoding=xudp&sni=15b171g.nl7.h1clayd.click&fp=firefox&sid=50a749f0eccb628c&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE#%E4%BB%A5%E8%89%B2%E5%88%97+V2CROSS.COM
-vmess://eyJhZGQiOiAiMjAyLjUwLjI1My42MCIsICJhaWQiOiAwLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgImhvc3QiOiAiIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiIiwgInBvcnQiOiAxMTM3MSwgInBzIjogIlx1NjViMFx1ODk3Zlx1NTE3MCBWMkNST1NTLkNPTSIsICJzY3kiOiAiYXV0byIsICJzZWN1cml0eSI6ICJhdXRvIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLCAic25pIjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICJub25lIiwgInYiOiAiMiJ9
-vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@132.243.65.220:8443?encryption=none&security=tls&sni=ee3.relayhub.icu&fp=chrome&alpn=h2%2Chttp%2F1.1&type=xhttp&path=%2Fconnect&mode=packet-up#%E7%BE%8E%E5%9B%BD+V2CROSS.COM
-vless://1cd30afb-73ad-4f73-b27a-5403e22d1c87@187.54.13.71:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=se02.static-s3.org&fp=chrome&pbk=Ah92GPz7DePQhzVy1wMpB2i7I-ONOHmFI8tmgs9Bvzw&sid=4ed692757445e6ab&type=tcp&headerType=none#%E5%B7%B4%E8%A5%BF+V2CROSS.COM
+vless://00000000-0000-0001-0000-000000000000@cdn.playremote.stream:443?&security=tls&fp=chrome&packet-encoding=xudp&alpn=http%2F1.1&sni=cdn.playremote.stream&type=ws&headerType=none&host=cdn.playremote.stream&path=%2Fsession-ws#%E4%BF%84%E7%BD%97%E6%96%AF+V2CROSS.COM
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.99.190.111:19999#%E7%BE%8E%E5%9B%BD+V2CROSS.COM
 ```
 
 
