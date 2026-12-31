@@ -59,11 +59,10 @@ Android 项目与版本：[GitHub](https://github.com/Pawdroid/shadowrocket_for_
 
 
 ```
-ss://2022-blake3-chacha20-poly1305:7AzUzgElI3AdOBdWqALZ8iUzJHSxGHBx3lr3MH32CFk%3D@108.129.248.177:443?udp=1#%E7%88%B1%E5%B0%94%E5%85%B0+V2CROSS.COM
+vless://640943ce-18c9-4136-bc26-edd525292e1a@relieved-alexia-voice-google-7eb68f94.koyeb.app:443?encryption=none&security=tls&sni=relieved-alexia-voice-google-7eb68f94.koyeb.app&type=ws&path=%2Fvless#%E7%BE%8E%E5%9B%BD+CloudFlare%E8%8A%82%E7%82%B9
+vless://a5073f2f-980e-4692-9228-2a9b9612641a@135.126.114.57:9443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=sirnichki.online&fp=firefox&pbk=WQhZMnljsxHuDLtQARxRT3PfjeUWeyGagb3iNpaEF0g&sid=5df35bd583ca9bb0&spx=%2F&type=tcp&headerType=none#%E7%BE%8E%E5%9B%BD+V2CROSS.COM
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@95.155.131.160:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#%E8%8D%B7%E5%85%B0+V2CROSS.COM
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.82.61.124:52014?security=reality&type=tcp&packetEncoding=xudp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%E8%8B%B1%E5%9B%BD+V2CROSS.COM
-ss://2022-blake3-chacha20-poly1305:crQ%2Fu2yhYOftKw1W41dny4lMF2Zhsb31kBK3OgaNCd8%3D@34.245.193.127:443?udp=1#%E7%88%B1%E5%B0%94%E5%85%B0+%E9%83%BD%E6%9F%8F%E6%9E%97Amazon%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@64.204.147.189:19999#%E7%BE%8E%E5%9B%BD+%E5%8A%A0%E5%B7%9E
-vless://159f66ab-622a-4760-9b41-3e4b6be8736f@85.10.147.85:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=vk.ru&fp=chrome&pbk=0fJjHaM598JLiE4O9esOI71L2kbend4mid_FxgVEfmA&sid=7c41e6ab7c162a95&type=tcp&headerType=none#%E6%B3%95%E5%9B%BD+AMEN%E7%BD%91%E7%BB%9C
 ```
 
 
